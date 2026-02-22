@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic Wallet Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero card">
+        <div>
+          <p class="eyebrow">Base Mainnet • Public Performance</p>
+          <h1>Agentic Wallet</h1>
+          <p class="subtitle">An AI-managed DeFi portfolio on Base, powered by OpenClaw + Coinbase AgentKit</p>
+        </div>
+        <div class="wallet-box">
+          <span class="label">Wallet Address</span>
+          <code id="walletAddress" class="mono"></code>
+          <button id="copyWallet" class="copy-btn">Copy</button>
+        </div>
+      </section>
+
+      <section class="grid stats-grid" id="stats"></section>
+
+      <section class="card">
+        <h2>Strategy</h2>
+        <p id="strategyText"></p>
+      </section>
+
+      <section class="card">
+        <h2>Trade Log</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Type</th>
+                <th>Pair</th>
+                <th>Amount</th>
+                <th>TX</th>
+              </tr>
+            </thead>
+            <tbody id="tradeRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Architecture</h2>
+        <div class="arch">
+          <div class="arch-node">OpenClaw Agent</div>
+          <div class="arrow">→</div>
+          <div class="arch-node">Coinbase AgentKit</div>
+          <div class="arrow">→</div>
+          <div class="arch-node">Base DeFi Protocols</div>
+        </div>
+        <p class="muted" id="architectureText"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built with OpenClaw</p>
+      <div class="links">
+        <a href="https://www.base.org/" target="_blank" rel="noreferrer">Base</a>
+        <a href="https://www.coinbase.com/agentkit" target="_blank" rel="noreferrer">Coinbase AgentKit</a>
+        <a href="https://github.com/joemacstevens/agentic-wallet-dashboard" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
